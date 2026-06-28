@@ -6,7 +6,7 @@
 
 <p align="center">
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
+![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?style=for-the-badge&logo=streamlit)
 ![ESP32](https://img.shields.io/badge/ESP32-IoT-orange?style=for-the-badge)
 ![MQTT](https://img.shields.io/badge/MQTT-Mosquitto-blueviolet?style=for-the-badge)
